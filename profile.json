@@ -22,5 +22,5 @@
     {"repo": "Repo-archaeologist-", "description": "Tool for exploring and analyzing repository history in Python.", "language": "Python", "language_color": "#3572A5"},
     {"repo": "gen-ai-full-stack", "description": "Full-stack generative AI web application built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"}
   ],
-  "tools": ["py", "ts", "js", "cpp", "java", "fastapi", "react", "nodejs", "express", "postgres", "mysql", "mongodb", "tailwind", "html", "docker", "githubactions", "git", "github", "vscode", "vercel"]
+  "tools": ["py", "ts", "js", "cpp", "java", "fastapi", "react", "nodejs", "express", "postgres", "mysql", "mongodb", "tailwind", "html", "docker", "githubactions", "git", "github", "vscode", "vercel", "pytorch", "tensorflow"]
 }

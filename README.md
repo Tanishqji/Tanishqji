@@ -23,7 +23,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, js, cpp, java, fastapi, react, nodejs, express, postgres, mysql, mongodb, tailwind, html, docker, githubactions, git, github, vscode, vercel">
+  <img src="assets/tools.svg" width="100%" alt="Tools I use: py, ts, js, cpp, java, fastapi, react, nodejs, express, postgres, mysql, mongodb, tailwind, html, docker, githubactions, git, github, vscode, vercel, pytorch, tensorflow">
 </p>
 
 <p align="center">
