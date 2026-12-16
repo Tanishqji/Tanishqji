@@ -1,7 +1,7 @@
 {
   "username": "Tanishqji",
   "name": "Tanishq sejwar",
-  "accent": "#38bdf8",
+  "accent": "#F95CA4",
   "roles": ["Full-Stack Developer", "AI & Python Builder", "Open Source"],
   "chips": ["@Tanishqji", "Indore, India"],
   "headlines": [
@@ -13,8 +13,7 @@
   "now": "building AI agents and full-stack apps.",
   "links": [
     {"kind": "linkedin", "label": "LinkedIn", "handle": "in/tanishq-sejwar", "url": "https://www.linkedin.com/in/tanishq-sejwar/"},
-    {"kind": "website", "label": "Portfolio", "handle": "my-portfolio", "url": "https://my-portfolio-gilt-eight-19.vercel.app/"},
-    {"kind": "github", "label": "GitHub", "handle": "@Tanishqji", "url": "https://github.com/Tanishqji"}
+    {"kind": "website", "label": "Portfolio", "handle": "my-portfolio", "url": "https://my-portfolio-gilt-eight-19.vercel.app/"}
   ],
   "work_subtitle": "featured projects",
   "projects": [

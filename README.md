@@ -7,9 +7,8 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/tanishq-sejwar/"><img src="assets/link-1.svg" width="32%" alt="LinkedIn in/tanishq-sejwar"></a>
-  <a href="https://my-portfolio-gilt-eight-19.vercel.app/"><img src="assets/link-2.svg" width="32%" alt="Portfolio my-portfolio"></a>
-  <a href="https://github.com/Tanishqji"><img src="assets/link-3.svg" width="32%" alt="GitHub @Tanishqji"></a>
+  <a href="https://www.linkedin.com/in/tanishq-sejwar/"><img src="assets/link-1.svg" width="48%" alt="LinkedIn in/tanishq-sejwar"></a>
+  <a href="https://my-portfolio-gilt-eight-19.vercel.app/"><img src="assets/link-2.svg" width="48%" alt="Portfolio my-portfolio"></a>
 </p>
 
 <p align="center">
