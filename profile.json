@@ -1,0 +1,27 @@
+{
+  "username": "Tanishqji",
+  "name": "Tanishq sejwar",
+  "accent": "#38bdf8",
+  "roles": ["Full-Stack Developer", "AI & Python Builder", "Open Source"],
+  "chips": ["@Tanishqji", "Indore, India"],
+  "headlines": [
+    "Building AI agents, full-stack web apps, and developer tools.",
+    "Shipping projects in Python, JavaScript, and Java.",
+    "Exploring generative AI and modern web engineering."
+  ],
+  "about": "Software developer from Indore building AI-powered tools, full-stack web applications, and interactive developer utilities. Always learning, shipping, and exploring new tech.",
+  "now": "building AI agents and full-stack apps.",
+  "links": [
+    {"kind": "linkedin", "label": "LinkedIn", "handle": "in/tanishq-sejwar", "url": "https://www.linkedin.com/in/tanishq-sejwar/"},
+    {"kind": "website", "label": "Portfolio", "handle": "my-portfolio", "url": "https://my-portfolio-gilt-eight-19.vercel.app/"},
+    {"kind": "github", "label": "GitHub", "handle": "@Tanishqji", "url": "https://github.com/Tanishqji"}
+  ],
+  "work_subtitle": "featured projects",
+  "projects": [
+    {"repo": "AI_Agent_with_Tanishq", "description": "Autonomous AI agent experiments and workflows built in Python.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Jobhunt-AI", "description": "AI-assisted job search and application helper built with Python.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "Repo-archaeologist-", "description": "Tool for exploring and analyzing repository history in Python.", "language": "Python", "language_color": "#3572A5"},
+    {"repo": "gen-ai-full-stack", "description": "Full-stack generative AI web application built with JavaScript.", "language": "JavaScript", "language_color": "#f1e05a"}
+  ],
+  "tools": ["py", "js", "ts", "react", "nodejs", "java", "git", "github", "vscode", "vercel"]
+}
